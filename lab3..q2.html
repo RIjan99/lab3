@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>YOUR_ROLL_NUMBER</title>
+</head>
+<body>
+
+    <h2>DOM Manipulation - Text & Style Changer</h2>
+
+    <p id="myText">Welcome to JavaScript Lab!</p>
+
+    <input type="text" id="newText" placeholder="Enter new text">
+
+    <button onclick="changeText()">Change Text</button>
+
+    <button onclick="changeColor()">Change Color</button>
+
+    <script>
+        function changeText() {
+            let text = document.getElementById("newText").value;
+
+            document.getElementById("myText").innerHTML = text;
+        }
+
+        function changeColor() {
+            let paragraph = document.getElementById("myText");
+
+            if (paragraph.style.color === "red") {
+                paragraph.style.color = "black";
+            } else {
+                paragraph.style.color = "red";
+            }
+        }
+    </script>
+
+</body>
+</html>
